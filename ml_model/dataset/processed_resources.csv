@@ -1,0 +1,6 @@
+resource_id,title,type,tags,difficulty
+R001,Introduction to Algebra,Video,algebra  math  basics,Beginner
+R002,Advanced Calculus Proofs,Notes,calculus  math  advanced,Advanced
+R003,Newton's Laws of Motion,Video,physics  mechanics  motion,Intermediate
+R004,Organic Chemistry Basics,Quiz,chemistry  science  organic,Beginner
+R005,Polynomial Equations 101,Notes,algebra  math  equations,Intermediate
